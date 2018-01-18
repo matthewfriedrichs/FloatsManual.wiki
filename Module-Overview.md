@@ -1,5 +1,6 @@
-Floats is as it looks.
+# It's exactly what you think it is.
 
-There are many guides to this module available on the internet, but this manual will get you up to speed on many of the best practices to get the most use out of this work horse.
+Now you can have the most widely used Eurorack module in your VCV Rack!
 
-Before we get started, I would like to give a special thanks to Timmy Churches of O_C fame for unintentionally naming this module.
+
+
